@@ -1,7 +1,7 @@
 # PRISM — core code for the Method section
 
-Reference implementation of §3 of *Towards Physics-Grounded Self-Evolving Agents
-for Fluorescence Microscopy Restoration* (`PRISM20261115.pdf`). Mapping notes:
+Reference implementation of *Towards Physics-Grounded Self-Evolving Agents
+for Fluorescence Microscopy Restoration*. Mapping notes:
 **[CODE_TO_METHOD.md](CODE_TO_METHOD.md)**.
 
 ```
@@ -12,14 +12,6 @@ prism/planner/memory/  §3.4  Eq. (4) retrieval + per-step EVOLVE
 prism/tools/           expert pools
 prism/planner/openai_backend.py   MLLM API backend (key via env)
 ```
-
-Aligned with the paper manuscript:
-
-- **Verifier** decides by interval gates on `s_FC` and residual-Laplacian `s_SP`.
-- **VERIFY** always uses the *current* state `x_t` (not the original `y`).
-- **Rollback** restores `x_t` and excludes only the failed tool (`EXCLUDE(u_t)`).
-- **Memory EVOLVE** runs *inside* the loop after each verified step.
-- **Laplacian φ11** is `mean((∇²x)²)` as in Table 2.
 
 ## Install
 
