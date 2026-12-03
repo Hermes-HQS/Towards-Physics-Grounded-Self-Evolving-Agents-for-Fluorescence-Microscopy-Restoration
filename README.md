@@ -1,8 +1,6 @@
-# PRISM — core code for the Method section
-
+# PRISM — core code
 Reference implementation of *Towards Physics-Grounded Self-Evolving Agents
-for Fluorescence Microscopy Restoration*. Mapping notes:
-**[CODE_TO_METHOD.md](CODE_TO_METHOD.md)**.
+for Fluorescence Microscopy Restoration*, (under review).
 
 ```
 prism/perception/      §3.1  φ(x_t): Table 2 (11 quantities; φ11 = E[(∇²x)²])
